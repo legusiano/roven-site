@@ -3,6 +3,11 @@
 Опубликован: https://legusiano.github.io/roven-site/ (GitHub Pages, репозиторий
 `legusiano/roven-site`, деплой из ветки `main`).
 
+Если Pages завис в статусе `errored` или деплой падает с «Deployment failed,
+try again later»: удалить environment `github-pages` в настройках репозитория и
+запустить сборку заново (`gh api -X DELETE repos/legusiano/roven-site/environments/github-pages`,
+затем `gh api -X POST repos/legusiano/roven-site/pages/builds`).
+
 Статический одностраничный сайт на HTML, CSS и нативном JavaScript. В проекте
 нет сборщика, библиотек анимации, аналитики или серверной обработки заявок.
 Шрифты Unbounded и Onest размещены локально в `assets/fonts/` (SIL OFL 1.1),
