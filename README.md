@@ -1,5 +1,8 @@
 # ROVEN — Dare to Create
 
+Опубликован: https://legusiano.github.io/roven-site/ (GitHub Pages, репозиторий
+`legusiano/roven-site`, деплой из ветки `main`).
+
 Статический одностраничный сайт на HTML, CSS и нативном JavaScript. В проекте
 нет сборщика, библиотек анимации, аналитики или серверной обработки заявок.
 Шрифты Unbounded и Onest размещены локально в `assets/fonts/` (SIL OFL 1.1),
